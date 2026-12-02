@@ -1,0 +1,8 @@
+# Captura
+opencv-python>=4.10
+
+# Procesamiento (instala PyTorch y torchvision automáticamente)
+ultralytics>=8.3
+
+# Segregación (comunicación con el Arduino por USB)
+pyserial>=3.5
